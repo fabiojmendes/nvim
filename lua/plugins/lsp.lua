@@ -23,18 +23,6 @@ return {
       inlay_hints = {
         enabled = false,
       },
-      servers = {
-        basedpyright = {
-          settings = {
-            basedpyright = {
-              analysis = {
-                typeCheckingMode = "standard",
-              },
-            },
-          },
-        },
-      },
-      setup = {},
     },
   },
 
@@ -52,7 +40,6 @@ return {
     "stevearc/conform.nvim",
     opts = {
       formatters_by_ft = {
-        markdown = { "dprint" },
         javascript = { "biome" },
         typescript = { "biome" },
         javascriptreact = { "biome" },

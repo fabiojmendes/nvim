@@ -27,4 +27,19 @@ return {
       },
     },
   },
+
+  {
+    "davidmh/mdx.nvim",
+    dependencies = "nvim-treesitter/nvim-treesitter",
+  },
+
+  {
+    "stevearc/conform.nvim",
+    opts = {
+      formatters_by_ft = {
+        markdown = { "dprint" },
+        mdx = { "prettier" },
+      },
+    },
+  },
 }
