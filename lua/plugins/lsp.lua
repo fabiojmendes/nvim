@@ -47,4 +47,14 @@ return {
       },
     },
   },
+
+  {
+    "mason-org/mason.nvim",
+    dependencies = {
+      { "Zeioth/mason-extra-cmds", opts = {} },
+    },
+    cmd = {
+      "MasonUpdateAll",
+    },
+  },
 }

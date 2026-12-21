@@ -5,3 +5,4 @@ vim.opt.relativenumber = false
 vim.opt.list = false
 vim.opt.conceallevel = 0
 vim.opt.clipboard = ""
+vim.opt.background = "dark"
